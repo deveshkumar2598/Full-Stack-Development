@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS font,text,color properties</title>
+    <style>
+        h1{
+            font-family: verdana;
+        }
+        p{
+            font-family: cursive;
+            font-size: 20px;
+            /* font-style: italic;
+            font-weight: bold; */
+            /* text-decoration: underline; */
+            line-height: 3;
+        }
+        h2{
+            text-align: center;
+            text-transform: uppercase;
+            text-decoration: underline;
+            text-decoration-color: aqua;
+            text-decoration-style: wavy; /* underlined will be in some design based on our preference */
+            text-decoration-thickness: 7px;
+            text-overflow: ellipsis;
+        }
+        .lorem{
+            text-overflow: ellipsis;
+            border: 1px solid #000;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Fonts</h1>
+        <h2>about fonts</h2>
+        <p class="lorem">this is a webpage on fonts
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatum cumque assumenda molestias fuga facilis quam nemo vitae facere in nobis.
+        </p>
+    </div>
+</body>
+</html>

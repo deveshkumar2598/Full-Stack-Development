@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <style>
+        /* this is an element selector */
+        /* div{
+            background-color: red;
+        } */
+        /* this is a class selector */
+        .red {
+            background-color: red;
+        }
+
+        /* id selector */
+        #green {
+            background-color: green;
+        }
+
+        /* child selector */
+        div>p {
+            color: blue;
+            background-color: brown;
+        }
+
+        /* descendant selector */
+        div p {
+            color: white;
+            background-color: black;
+        }
+
+        /* universal selector */
+        * {
+            margin: 0;
+            /*these are the main selectors*/
+            padding: 0;
+            /*these are the main selectors*/
+        }
+
+        /* pseudo selector */
+        a:visited {
+            color: yellow;
+        }
+
+        a:link {
+            color: red;
+        }
+
+        a:active {
+            background-color: green;
+        }
+
+        a:hover {
+            background-color: rgb(0, 0, 0);
+        }
+        p:first-child{
+            background-color: aqua;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="one">
+        <p>i am one</p>
+        <p>i am two</p>
+    </main>
+    <div class="red">
+        i am a div
+        <!-- this is used for child selector -->
+        <!-- <p>i am a paragraph in div</p> -->
+        <!-- this is used for descendant selector -->
+        <article>
+            <p>i am a paragraph in article</p>
+        </article>
+    </div>
+
+    <div id="green">
+        i am a div2
+    </div>
+    <!-- this used for pseudo selector -->
+    <a href="https://www.google.com">go to google</a>
+    <a href="https://www.facebook.com">go to facebook</a>
+
+</body>
+
+</html>

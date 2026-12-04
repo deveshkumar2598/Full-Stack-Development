@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css specifity and cascading</title>
+    <style>
+        .yellow{
+            color: yellow;
+        }
+        .cred{
+            color: red;
+        }
+        /* this color is applied to the h1 */
+        /* bcz it has higher specificity */
+        .cpurple{
+            color: purple;
+        }
+        h1{
+            color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1 class="yellow cred cpurple">CSS Specificity and Cascading</h1>
+    </div>
+
+</body>
+</html>
