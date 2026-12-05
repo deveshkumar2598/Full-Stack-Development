@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Sizing Units</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        html{
+            font-size: 12px;
+        }
+
+        .box {
+            box-sizing: border-box;
+            border: 2px solid black;
+            /* width: 2048px; */
+            width: 80vw;
+            height: 10vh;
+            margin: auto;
+            background-color: #9c1818;
+        }
+
+        .container {
+            box-sizing: border-box;
+            border: 2px solid black;
+            width: 80vw;
+            /* height: 80vh; */
+            min-height: 80vh;
+            margin: 23px auto;
+            /* font-size: 18px; */
+            background-color: #ffffff;
+        }
+
+        .container > p {
+            font-size: 2em;
+            width: 50%;
+            border: 2px solid blue;
+        }
+        .mycont{
+            box-sizing: border-box;
+            border: 2px solid black;
+            margin: 23px auto;
+            color: red;
+            font-size: 22px;
+            width: 80vw;/* for the particular system it is vh for mine it is vh */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">this is a box</div>
+    <div class="container">
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Harum aspernatur laborum deleniti repellendus, libero nam, distinctio cum laudantium vero eum, neque quod tempore.</p>
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ad a mollitia, provident ipsa quae, soluta odio eum libero, dolore dolorem porro aspernatur distinctio quibusdam ab ratione pariatur eius accusamus enim illo laudantium? Sit voluptatum facilis quas, natus quaerat laborum cum eligendi eos magnam voluptates! Iure tempora voluptatibus delectus perferendis temporibus ducimus. Autem neque voluptate explicabo ad nisi debitis. Cumque consequuntur quae officia harum. Inventore, dolorum est, et rem atque ea labore autem laudantium ad provident rerum temporibus tempora unde aliquid explicabo eaque sequi vel, deserunt dolores pariatur facilis mollitia aut obcaecati doloribus. Aut itaque, obcaecati nihil temporibus porro nobis quibusdam voluptatum delectus, consequatur id optio pariatur esse, ducimus quod. Perferendis fuga dolores tempora quae? Quos eligendi illo voluptates officia non voluptatum dignissimos fuga, quo error, atque ab, hic libero ullam! Ullam expedita alias rem nulla nam minus facilis sint iste, eligendi voluptatum eos reiciendis explicabo officiis minima quidem ipsum neque necessitatibus, totam, nemo ab ex deserunt. Consequuntur reprehenderit, inventore ratione eveniet itaque ex magni est consequatur quae quia, nobis odio magnam perspiciatis commodi sunt assumenda soluta quas nam dolor, dolore tempora officiis optio facere. Officiis dolor odit possimus delectus commodi quidem, nesciunt neque, omnis minima, rerum voluptate vero? Quos, necessitatibus et. Inventore incidunt temporibus officia labore quaerat fugiat magni nesciunt illum doloremque dignissimos! Iste laboriosam repellendus molestias blanditiis magnam unde esse architecto similique recusandae eaque iusto dolores cupiditate minima, fugiat debitis inventore corporis!
+    </div>
+
+    <div class="mycont">
+        i am another container 
+    </div>
+</body>
+
+</html>
