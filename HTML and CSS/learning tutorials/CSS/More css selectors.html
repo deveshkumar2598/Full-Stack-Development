@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More css selectors</title>
+    <style>
+        /* .box:first-child:first-child{
+            background-color: red;
+        } */
+
+        /* .box::first-line{
+            color: red;
+        } */
+
+        /* .boxes *{
+            color: blue;
+            border: 2px solid black;
+        }
+
+        [data-color="primary"]{
+            padding-top: 45px;
+        } */
+
+        /* .box:nth-child(even){
+            background-color: blue;
+        } */
+
+        /* .box:nth-last-child(1){
+            background-color: red;
+        } */
+
+        .boxes::before{
+            content: "devesh";
+            color: red;
+        }
+        .boxes::after{
+            content: "doing web development course";
+            color: blue;
+        }
+
+        ::selection{
+            background-color: black;
+            color: aqua;
+        }
+
+        .box::first-letter{
+            color: peru;
+            font-size: 30px;
+        }
+        input::placeholder{
+            color: rgb(99, 99, 147);
+        }
+    </style>
+</head>
+<body>
+    <div class="boxes">
+        <div data-color="primary" class="box">i am first box</div>
+        <div class="box">hey i am a box</div>
+        <div class="box">hey i am a box</div>
+        <div class="box">hey i am a box</div>
+        <input type="text" placeholder="Type your name here">
+    </div>
+</body>
+</html>
