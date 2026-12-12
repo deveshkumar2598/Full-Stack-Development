@@ -24,11 +24,7 @@ Topics covered:
 ### 2. CSS — In Progress 🔄
 
 Topics I'm learning:
-- CSS selectors
-- Colors and backgrounds
-- Fonts and text styling
 - Box model
-- Specificity and cascading
 - Flexbox and Grid
 - Responsive web design...
 
